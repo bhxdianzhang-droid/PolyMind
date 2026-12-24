@@ -1,0 +1,15 @@
+{
+  "backend": "deepseek-flash",
+  "model": "deepseek-flash",
+  "model_id": "DeepSeek-V4.1-Flash",
+  "method": "polymind",
+  "width": 4,
+  "max_width": 8,
+  "cycles": 5,
+  "worker_tokens": 256,
+  "actor_tokens": 1024,
+  "planner_tokens": 320,
+  "reducer_tokens": 448,
+  "api_workers": 24,
+  "datasets": ["humaneval", "mbpp", "gsm8k", "math", "hotpotqa", "2wiki"]
+}

@@ -1,0 +1,436 @@
+{
+  "Llama-3.1-8B-Instruct": [
+    {
+      "method": "polymind",
+      "scores": {
+        "humaneval": 81.25,
+        "mbpp": 62.5,
+        "gsm8k": 95.0,
+        "math": 60.0,
+        "hotpotqa": 83.75,
+        "2wiki": 65.0
+      },
+      "macro6": 74.58333333333333,
+      "n_benchmarks": 6,
+      "tokens_per_q": 18752.225,
+      "rel_cost": 28.99398929282387,
+      "avg_k": 3.9954476479514414,
+      "near_dup_pct": 19.423368740515933,
+      "mean_sim": 0.24456931856161895
+    },
+    {
+      "method": "polymind_t3",
+      "scores": {
+        "humaneval": 76.25,
+        "mbpp": 63.75,
+        "gsm8k": 92.5,
+        "math": 55.0,
+        "hotpotqa": 76.25,
+        "2wiki": 65.0
+      },
+      "macro6": 71.45833333333333,
+      "n_benchmarks": 6,
+      "tokens_per_q": 11860.766666666666,
+      "rel_cost": 18.338674036708476,
+      "avg_k": 3.9679245283018867,
+      "near_dup_pct": 21.88679245283019,
+      "mean_sim": 0.2516599382340384
+    },
+    {
+      "method": "wo_scope_matrix",
+      "scores": {
+        "humaneval": 76.25,
+        "mbpp": 60.0,
+        "gsm8k": 87.5,
+        "math": 51.25,
+        "hotpotqa": 76.25,
+        "2wiki": 61.25
+      },
+      "macro6": 68.75,
+      "n_benchmarks": 6,
+      "tokens_per_q": 7463.002083333334,
+      "rel_cost": 11.539014836718785,
+      "avg_k": 4.0,
+      "near_dup_pct": 100.0,
+      "mean_sim": 1.0
+    },
+    {
+      "method": "polymind_t2",
+      "scores": {
+        "humaneval": 72.5,
+        "mbpp": 55.0,
+        "gsm8k": 88.75,
+        "math": 57.5,
+        "hotpotqa": 78.75,
+        "2wiki": 60.0
+      },
+      "macro6": 68.75,
+      "n_benchmarks": 6,
+      "tokens_per_q": 10351.210416666667,
+      "rel_cost": 16.00465459371356,
+      "avg_k": 4.002577319587629,
+      "near_dup_pct": 21.1340206185567,
+      "mean_sim": 0.2567071495292192
+    },
+    {
+      "method": "depth_rl",
+      "scores": {
+        "humaneval": 76.25,
+        "mbpp": 58.75,
+        "gsm8k": 88.75,
+        "math": 52.5,
+        "hotpotqa": 75.0,
+        "2wiki": 57.5
+      },
+      "macro6": 68.125,
+      "n_benchmarks": 6,
+      "tokens_per_q": 6748.672916666666,
+      "rel_cost": 10.434545782519342,
+      "avg_k": 0.0,
+      "near_dup_pct": 0.0,
+      "mean_sim": 0.0
+    },
+    {
+      "method": "dot",
+      "scores": {
+        "humaneval": 77.5,
+        "mbpp": 60.0,
+        "gsm8k": 90.0,
+        "math": 51.25,
+        "hotpotqa": 70.0,
+        "2wiki": 58.75
+      },
+      "macro6": 67.91666666666667,
+      "n_benchmarks": 6,
+      "tokens_per_q": 5502.4375,
+      "rel_cost": 8.507663168473744,
+      "avg_k": 0.0,
+      "near_dup_pct": 0.0,
+      "mean_sim": 0.0
+    },
+    {
+      "method": "wo_polybrief",
+      "scores": {
+        "humaneval": 73.75,
+        "mbpp": 60.0,
+        "gsm8k": 82.5,
+        "math": 46.25,
+        "hotpotqa": 78.75,
+        "2wiki": 65.0
+      },
+      "macro6": 67.70833333333333,
+      "n_benchmarks": 6,
+      "tokens_per_q": 8309.072916666666,
+      "rel_cost": 12.847177931105568,
+      "avg_k": 3.830808080808081,
+      "near_dup_pct": 33.58585858585859,
+      "mean_sim": 0.2513425841196228
+    },
+    {
+      "method": "fixed_kl",
+      "scores": {
+        "humaneval": 72.5,
+        "mbpp": 58.75,
+        "gsm8k": 88.75,
+        "math": 46.25,
+        "hotpotqa": 75.0,
+        "2wiki": 63.75
+      },
+      "macro6": 67.5,
+      "n_benchmarks": 6,
+      "tokens_per_q": 8786.489583333334,
+      "rel_cost": 13.585341734150223,
+      "avg_k": 4.0,
+      "near_dup_pct": 28.75318066157761,
+      "mean_sim": 0.22300848496214312
+    },
+    {
+      "method": "wo_role_balance",
+      "scores": {
+        "humaneval": 70.0,
+        "mbpp": 61.25,
+        "gsm8k": 87.5,
+        "math": 52.5,
+        "hotpotqa": 75.0,
+        "2wiki": 58.75
+      },
+      "macro6": 67.5,
+      "n_benchmarks": 6,
+      "tokens_per_q": 8649.479166666666,
+      "rel_cost": 13.373501349671116,
+      "avg_k": 3.94910941475827,
+      "near_dup_pct": 28.24427480916031,
+      "mean_sim": 0.263605822089658
+    },
+    {
+      "method": "retroformer",
+      "scores": {
+        "humaneval": 76.25,
+        "mbpp": 58.75,
+        "gsm8k": 93.75,
+        "math": 53.75,
+        "hotpotqa": 65.0,
+        "2wiki": 56.25
+      },
+      "macro6": 67.29166666666667,
+      "n_benchmarks": 6,
+      "tokens_per_q": 7818.220833333334,
+      "rel_cost": 12.088240789058322,
+      "avg_k": 0.0,
+      "near_dup_pct": 0.0,
+      "mean_sim": 0.0
+    },
+    {
+      "method": "wo_verify",
+      "scores": {
+        "humaneval": 73.75,
+        "mbpp": 61.25,
+        "gsm8k": 88.75,
+        "math": 51.25,
+        "hotpotqa": 71.25,
+        "2wiki": 56.25
+      },
+      "macro6": 67.08333333333333,
+      "n_benchmarks": 6,
+      "tokens_per_q": 8355.577083333334,
+      "rel_cost": 12.919080935170689,
+      "avg_k": 3.843989769820972,
+      "near_dup_pct": 31.713554987212277,
+      "mean_sim": 0.24761076935794687
+    },
+    {
+      "method": "self_refine",
+      "scores": {
+        "humaneval": 81.25,
+        "mbpp": 57.5,
+        "gsm8k": 87.5,
+        "math": 56.25,
+        "hotpotqa": 67.5,
+        "2wiki": 52.5
+      },
+      "macro6": 67.08333333333333,
+      "n_benchmarks": 6,
+      "tokens_per_q": 5491.135416666667,
+      "rel_cost": 8.490188309722141,
+      "avg_k": 0.0,
+      "near_dup_pct": 0.0,
+      "mean_sim": 0.0
+    },
+    {
+      "method": "wo_isolation",
+      "scores": {
+        "humaneval": 72.5,
+        "mbpp": 52.5,
+        "gsm8k": 90.0,
+        "math": 48.75,
+        "hotpotqa": 81.25,
+        "2wiki": 52.5
+      },
+      "macro6": 66.25,
+      "n_benchmarks": 6,
+      "tokens_per_q": 9572.472916666668,
+      "rel_cost": 14.800599782248765,
+      "avg_k": 3.8743718592964824,
+      "near_dup_pct": 33.41708542713568,
+      "mean_sim": 0.24425421622992333
+    },
+    {
+      "method": "wo_width_memory",
+      "scores": {
+        "humaneval": 68.75,
+        "mbpp": 63.75,
+        "gsm8k": 87.5,
+        "math": 42.5,
+        "hotpotqa": 75.0,
+        "2wiki": 60.0
+      },
+      "macro6": 66.25,
+      "n_benchmarks": 6,
+      "tokens_per_q": 8432.595833333333,
+      "rel_cost": 13.038164447279074,
+      "avg_k": 3.9263959390862944,
+      "near_dup_pct": 21.82741116751269,
+      "mean_sim": 0.19041361538038631
+    },
+    {
+      "method": "polymind_sft",
+      "scores": {
+        "humaneval": 70.0,
+        "mbpp": 56.25,
+        "gsm8k": 90.0,
+        "math": 51.25,
+        "hotpotqa": 75.0,
+        "2wiki": 55.0
+      },
+      "macro6": 66.25,
+      "n_benchmarks": 6,
+      "tokens_per_q": 8276.527083333332,
+      "rel_cost": 12.796856780245193,
+      "avg_k": 3.7088607594936707,
+      "near_dup_pct": 12.40506329113924,
+      "mean_sim": 0.19006886648196214
+    },
+    {
+      "method": "reflexion",
+      "scores": {
+        "humaneval": 75.0,
+        "mbpp": 58.75,
+        "gsm8k": 87.5,
+        "math": 52.5,
+        "hotpotqa": 71.25,
+        "2wiki": 48.75
+      },
+      "macro6": 65.625,
+      "n_benchmarks": 6,
+      "tokens_per_q": 6288.483333333334,
+      "rel_cost": 9.72301785173589,
+      "avg_k": 0.0,
+      "near_dup_pct": 0.0,
+      "mean_sim": 0.0
+    },
+    {
+      "method": "parallel_vote",
+      "scores": {
+        "humaneval": 77.5,
+        "mbpp": 56.25,
+        "gsm8k": 88.75,
+        "math": 51.25,
+        "hotpotqa": 67.5,
+        "2wiki": 52.5
+      },
+      "macro6": 65.625,
+      "n_benchmarks": 6,
+      "tokens_per_q": 7888.377083333334,
+      "rel_cost": 12.196713760203062,
+      "avg_k": 4.0,
+      "near_dup_pct": 100.0,
+      "mean_sim": 1.0
+    },
+    {
+      "method": "parammem",
+      "scores": {
+        "humaneval": 76.25,
+        "mbpp": 57.5,
+        "gsm8k": 87.5,
+        "math": 51.25,
+        "hotpotqa": 68.75,
+        "2wiki": 51.25
+      },
+      "macro6": 65.41666666666667,
+      "n_benchmarks": 6,
+      "tokens_per_q": 6901.958333333333,
+      "rel_cost": 10.671549963600754,
+      "avg_k": 0.0,
+      "near_dup_pct": 0.0,
+      "mean_sim": 0.0
+    },
+    {
+      "method": "parallel_union",
+      "scores": {
+        "humaneval": 76.25,
+        "mbpp": 56.25,
+        "gsm8k": 85.0,
+        "math": 53.75,
+        "hotpotqa": 67.5,
+        "2wiki": 52.5
+      },
+      "macro6": 65.20833333333333,
+      "n_benchmarks": 6,
+      "tokens_per_q": 6931.185416666666,
+      "rel_cost": 10.716739787273792,
+      "avg_k": 4.0,
+      "near_dup_pct": 100.0,
+      "mean_sim": 1.0
+    },
+    {
+      "method": "parallel_summary",
+      "scores": {
+        "humaneval": 76.25,
+        "mbpp": 55.0,
+        "gsm8k": 88.75,
+        "math": 50.0,
+        "hotpotqa": 68.75,
+        "2wiki": 48.75
+      },
+      "macro6": 64.58333333333333,
+      "n_benchmarks": 6,
+      "tokens_per_q": 8271.904166666667,
+      "rel_cost": 12.789708999310669,
+      "avg_k": 4.0,
+      "near_dup_pct": 100.0,
+      "mean_sim": 1.0
+    },
+    {
+      "method": "polymind_prompt",
+      "scores": {
+        "humaneval": 73.75,
+        "mbpp": 57.5,
+        "gsm8k": 87.5,
+        "math": 50.0,
+        "hotpotqa": 63.75,
+        "2wiki": 43.75
+      },
+      "macro6": 62.708333333333336,
+      "n_benchmarks": 6,
+      "tokens_per_q": 8749.30625,
+      "rel_cost": 13.52785025415048,
+      "avg_k": 3.9135802469135803,
+      "near_dup_pct": 23.456790123456788,
+      "mean_sim": 0.11253161702981636
+    },
+    {
+      "method": "sc",
+      "scores": {
+        "humaneval": 58.75,
+        "mbpp": 47.5,
+        "gsm8k": 87.5,
+        "math": 55.0,
+        "hotpotqa": 57.5,
+        "2wiki": 31.25
+      },
+      "macro6": 56.25,
+      "n_benchmarks": 6,
+      "tokens_per_q": 4403.2125,
+      "rel_cost": 6.808082565083781,
+      "avg_k": 0.0,
+      "near_dup_pct": 0.0,
+      "mean_sim": 0.0
+    },
+    {
+      "method": "vanilla",
+      "scores": {
+        "humaneval": 65.0,
+        "mbpp": 50.0,
+        "gsm8k": 81.25,
+        "math": 42.5,
+        "hotpotqa": 62.5,
+        "2wiki": 27.5
+      },
+      "macro6": 54.791666666666664,
+      "n_benchmarks": 6,
+      "tokens_per_q": 646.7625,
+      "rel_cost": 1.0,
+      "avg_k": 0.0,
+      "near_dup_pct": 0.0,
+      "mean_sim": 0.0
+    },
+    {
+      "method": "cot",
+      "scores": {
+        "humaneval": 66.25,
+        "mbpp": 45.0,
+        "gsm8k": 86.25,
+        "math": 48.75,
+        "hotpotqa": 50.0,
+        "2wiki": 28.75
+      },
+      "macro6": 54.166666666666664,
+      "n_benchmarks": 6,
+      "tokens_per_q": 885.2916666666666,
+      "rel_cost": 1.3688048807199962,
+      "avg_k": 0.0,
+      "near_dup_pct": 0.0,
+      "mean_sim": 0.0
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+[
+  {
+    "dataset": "mbpp",
+    "id": "219",
+    "question": "Write a Python function named `extract_min_max`.\nWrite a function to extract maximum and minimum k elements in the given tuple.\nExample test case:\nassert extract_min_max((5, 20, 3, 7, 6, 8), 2) == (3, 5, 8, 20)",
+    "reference": "",
+    "outcomes": {
+      "vanilla": {
+        "score": 0,
+        "cycles": 0,
+        "input_tokens": 103,
+        "output_tokens": 39,
+        "prediction": "```python\ndef extract_min_max(tup, k):\n    sorted_tup = sorted(tup)\n    return tuple(sorted_tup[:k] + sorted_tup[-k:])\n```"
+      },
+      "retroformer": {
+        "score": 0,
+        "cycles": 5,
+        "input_tokens": 5826,
+        "output_tokens": 1602,
+        "prediction": "```python\ndef extract_min_max(tup, k):\n    sorted_tup = sorted(tup)\n    n = len(sorted_tup)\n    k = min(k, n)\n    return tuple(sorted_tup[:k] + sorted_tup[n - k:])\n```"
+      },
+      "polymind": {
+        "score": 1,
+        "cycles": 1,
+        "input_tokens": 2810,
+        "output_tokens": 1057,
+        "prediction": "```python\ndef extract_min_max(tup, k):\n    if k == 0 or not tup:\n        return ()\n    sorted_tup = sorted(tup)\n    k = min(k, len(sorted_tup))\n    if 2 * k >= len(sorted_tup):\n        return tuple(sorted_tup)\n    return tuple(sorted_tup[:k] + sorted_tup[-k:])\n```",
+        "first_plan": {
+          "cycle": 1,
+          "K": 3,
+          "L": 128,
+          "scopes": [
+            "Return order and structure of the result tuple",
+            "Edge cases for k relative to input size",
+            "Input handling and sorting assumptions"
+          ],
+          "constraints": [
+            "Check whether the expected output ordering matches the concatenation of lowest k then highest k elements, and whether the example assertion passes.",
+            "Check behavior when k equals 0, k equals len(tup), k exceeds len(tup), or tup is empty; identify any duplicates or unintended overlaps.",
+            "Check whether sorting the tuple is valid for arbitrary comparable elements and whether the function signature/name matches the required extract_min_max."
+          ],
+          "fallback": false,
+          "mean_sim": 0.0574,
+          "near_duplicate": false
+        }
+      }
+    }
+  },
+  {
+    "dataset": "hotpotqa",
+    "id": "5a791a97554299148911f9f2",
+    "question": "[Kimmy Schmidt] Kimberly Couger \"Kimmy\" Schmidt is the title character on the Netflix original series \"Unbreakable Kimmy Schmidt\".\n[Claire Temple (Marvel Cinematic Universe)] Claire Temple is a character portrayed by Rosario Dawson in the television series of the Marvel Cinematic Universe (MCU), based on the comic characters Claire Temple and Night Nurse.  A nurse who gives medical aid to vigilantes, she first appeared in the first season of \"Daredevil\" (2015–).  Dawson then signed a deal to return for the second season of the series, as well as potentially appear in any other Marvel Netflix series.  She has since reprised the role in \"Jessica Jones\", \"Luke Cage\", \"Iron Fist\", and \"The Defenders\".  The character has also appeared in a \"Jessica Jones\" tie-in comic.\n[Brenda Bennett] Brenda Bennett (born Brenda Elizabeth Claire Siobhan; 24 January 1962) is a British-American singer from Scotland.  She is best known as a member of the American group Vanity 6 who married the musician Prince's set-designer Roy Bennett, and then became Prince's \"wardrobe mistress.\"  She started off in a CBS Records band called Ken Lyon and Tombstone which toured with Mott the Hoople and Queen.  Years later, through Roy Bennett, Prince gave her a \"tough-girl, cigarette-smoking\" persona and enlisted her in a girlgroup, Vanity 6, that he was attempting to create in 1982.\n[Claire Liddell] Elizabeth Claire Liddell (b. 24 May ?)  is a Scottish pianist and composer.  She was born in Glasgow and studied at the Royal Scottish Academy of Music and Drama in Glasgow and the Royal College of Music in London with Andrew Lloyd Webber.\n[Unbreakable Kimmy Schmidt] Unbreakable Kimmy Schmidt is an American television sitcom created by Tina Fey and Robert Carlock, starring Ellie Kemper in the title role, that has streamed on Netflix since March 6, 2015.  Originally set for a 13-episode first season on NBC for spring 2015, the show was sold to Netflix and given a two-season order.\n[List of Unbreakable Kimmy Schmidt episodes] \"Unbreakable Kimmy Schmidt\" is an American sitcom created by Tina Fey and Robert Carlock, starring Ellie Kemper in the title role, that has streamed on Netflix since March 6, 2015.  Originally set for a 13-episode first season on NBC for spring 2015, the show was sold to Netflix and given a two-season order.\n[Ellie Kemper] Elizabeth Claire Kemper (born May 2, 1980) is an American actress and comedian.  She gained prominence when she starred in the NBC series \"The Office\" as receptionist Erin Hannon for the final five seasons.  After her role in \"The Office\", she was cast in a leading role as Kimmy Schmidt in the Netflix comedy series \"Unbreakable Kimmy Schmidt\", for which she has received critical acclaim.  Kemper is also known for her supporting roles in the films \"Bridesmaids\" (2011) and \"21 Jump Street\" (2012).\n[Wet Hot American Summer (series)] The Wet Hot American Summer series is an American satirical comedy film and two Netflix series' directed by David Wain and written by Wain and Michael Showalter.  The series features an ensemble cast, including Janeane Garofalo, Molly Shannon, Paul Rudd, Christopher Meloni, Michael Showalter (and various other members of MTV's sketch comedy group The State), Elizabeth Banks, Ken Marino, Michael Ian Black, Bradley Cooper, Amy Poehler, Zak Orth, David Hyde Pierce and A. D. Miles.  The film takes place during the last full day at a fictional summer camp in 1981, and spoofs the sex comedies aimed at teen audiences of that era.  The first Netflix series was a prequel to the film focusing on the first day of camp in 1981.  The second Netflix series sees the camp counselors return to Camp Firewood 10 years later, as originally planned in the final scene of the 2001 film.\n[Azie Mira Dungey] Azie Mira Dungey is an American actress, comedian and writer.  She wrote and played the lead role in the comedic web series \"Ask a Slave,\" and is currently, \". . .writing a book as a follow-up to the series.\"  Dungey is also currently a writer for the Netflix series \"Unbreakable Kimmy Schmidt\", produced by Tina Fey and Robert Carlock.\n[Sam Means] Sam Means is an American comedy writer.  He won three Emmy awards for his work on \"The Daily Show with Jon Stewart\", and wrote for both \"30 Rock\" and \"Parks and Recreation\" on NBC.  He is currently a writer and producer on the Netflix series \"Unbreakable Kimmy Schmidt\".\n\nQuestion: Which Netflix series \"Unbreakable\" character is Elizabeth Claire Kemper known for playing?",
+    "reference": "Kimberly Couger \"Kimmy\" Schmidt",
+    "outcomes": {
+      "vanilla": {
+        "score": 0,
+        "cycles": 0,
+        "input_tokens": 1105,
+        "output_tokens": 5,
+        "prediction": "Answer: Kimmy Schmidt"
+      },
+      "retroformer": {
+        "score": 0,
+        "cycles": 5,
+        "input_tokens": 16686,
+        "output_tokens": 1465,
+        "prediction": "The passage on Ellie Kemper states she was cast in a leading role as Kimmy Schmidt in the Netflix comedy series \"Unbreakable Kimmy Schmidt.\" The passage on Kimmy Schmidt identifies her as the title character of that series. So Elizabeth Claire Kemper is known for playing Kimmy Schmidt, the title character.\n\nAnswer: Kimmy Schmidt"
+      },
+      "polymind": {
+        "score": 1,
+        "cycles": 1,
+        "input_tokens": 9998,
+        "output_tokens": 1111,
+        "prediction": "Elizabeth Claire Kemper is Ellie Kemper, who stars in the Netflix series \"Unbreakable Kimmy Schmidt\" in the title role. The passage [Kimmy Schmidt] states: \"Kimberly Couger 'Kimmy' Schmidt is the title character on the Netflix original series 'Unbreakable Kimmy Schmidt'.\" So the character she is known for playing is Kimberly Couger \"Kimmy\" Schmidt.\n\nAnswer: Kimberly Couger \"Kimmy\" Schmidt",
+        "first_plan": {
+          "cycle": 1,
+          "K": 3,
+          "L": 128,
+          "scopes": [
+            "Entity linking between Ellie Kemper and Elizabeth Claire Kemper",
+            "Exact character name and phrasing against source text",
+            "Multi-hop reasoning from question to answer"
+          ],
+          "constraints": [
+            "Verify from the passages that Elizabeth Claire Kemper is the same person as Ellie Kemper, and that the answer names the character rather than the actress.",
+            "Check the answer string against the passages: the character is named 'Kimmy Schmidt' in 'Unbreakable Kimmy Schmidt'; flag any mismatch in capitalization, spacing, or wording.",
+            "Confirm the chain: question asks which Netflix series 'Unbreakable' character Elizabeth Claire Kemper plays; passages state Ellie Kemper plays Kimmy Schmidt in Unbreakable Kimmy Schmidt; ensure the chosen answer satisfie"
+          ],
+          "fallback": false,
+          "mean_sim": 0.0197,
+          "near_duplicate": false
+        }
+      }
+    }
+  },
+  {
+    "dataset": "2wiki",
+    "id": "0bedb7e80bdc11eba7f7acde48001122",
+    "question": "[John Middleton Murry Jr.] John Middleton Murry Jr. (9 May 1926 – 31 March 2002) was an English writer who used the names Colin Murry and Richard Cowper.\n[John Middleton Murry] John Middleton Murry (6 August 1889 – 12 March 1957) was an English writer. He was a prolific author, producing more than 60 books and thousands of essays and reviews on literature, social issues, politics, and religion during his lifetime. A prominent critic, Murry is best remembered for his association with Katherine Mansfield, whom he married in 1918 as her second husband, for his friendship with D. H. Lawrence and T. S. Eliot, and for his friendship (and brief affair) with Frieda Lawrence. Following Mansfield's death, Murry edited her work.\n[John Middleton (footballer, born 1955)] John Middleton( born 11 July 1955) is an English former footballer who played for Bradford City and Macclesfield Town. He was born in Rawmarsh, near Rotherham.\n[Anne Estelle Rice] Anne Estelle Rice( 1877 – 1959) was an American sculptor and artist who was one of the chief illustrators for the British periodical\" Rhythm\", edited by John Middleton Murry and Michael Sadleir from 1911 to 1913. She established a close relationship with Katherine Mansfield, and famously painted her wearing red.\n[Philip Mairet] Philip Mairet( full name: Philippe Auguste Mairet; 1886–1975) was a designer, writer and journalist. He had a wide range of interest: crafts, Alfred Adler and psychiatry, and Social Credit. He translated major figures including Jean- Paul Sartre. He wrote biographies of Sir Patrick Geddes and A. R. Orage, with both of whom he was closely associated, as well as of John Middleton Murry. As editor of the\" New English Weekly\" in the 1930s, he championed both Christian socialism, as it was known at the time, and ideas on agriculture that would come together later as organic farming.\n[J. W. N. Sullivan] John William Navin Sullivan( 1886–1937) was a popular science writer and literary journalist, and the author of a study of Beethoven. He wrote some of the earliest non-technical accounts of Einstein ’s General Theory of Relativity, and was known personally to many important writers in London in the 1920s, including Aldous Huxley, John Middleton Murry, Wyndham Lewis, Aleister Crowley and T. S. Eliot.\n[Lamman Rucker] Lamman Rucker( born October 6, 1971) is an American actor. Rucker began his career on the daytime soap operas\" As the World Turns\" and\" All My Children\", before roles in Tyler Perry's films \" Why Did I Get Married? Why Did I Get Married Too?\", and\" Meet the Browns\", and its television adaptation. In 2016, he began starring as Jacob Greenleaf in the Oprah Winfrey Network drama series,\" Greenleaf\".\n[John Middleton (architect)] John Middleton( 1820–1885) was an English architect of the 19th century. He was born in York, in August 1820.\n[Richard T. Jones] Richard Timothy Jones( born January 16, 1972) is an American actor. Jones is best known for his portrayals of Laveinio in the dramatic film\" The Wood\"( 1999) and Mike of the dramatic films\" Why Did I Get Married?\"( 2007) and\" Why Did I Get Married Too?\"( 2010). He is also well known for his role as Bruce Van Exel, court services officer on the CBS television series\" Judging Amy\" that aired from 1999 to 2005.\n[Katherine Mansfield] Kathleen Mansfield Murry (\"née\" Beauchamp; 14 October 1888 – 9 January 1923) was a prominent New Zealand modernist short story writer and poet who was born and brought up in colonial New Zealand and wrote under the pen name of Katherine Mansfield. At the age of 19, she left New Zealand and settled in England, where she became a friend of writers such as D. H. Lawrence and Virginia Woolf. Mansfield was diagnosed with extrapulmonary tuberculosis in 1917; the disease claimed her life at the age of 34.\n\nQuestion: Why did John Middleton Murry's wife die?",
+    "reference": "tuberculosis",
+    "outcomes": {
+      "vanilla": {
+        "score": 0,
+        "cycles": 0,
+        "input_tokens": 978,
+        "output_tokens": 5,
+        "prediction": "Answer: extrapulmonary tuberculosis"
+      },
+      "retroformer": {
+        "score": 0,
+        "cycles": 5,
+        "input_tokens": 15091,
+        "output_tokens": 1412,
+        "prediction": "John Middleton Murry married Katherine Mansfield in 1918, making her his wife. The passage on Katherine Mansfield states she was diagnosed with extrapulmonary tuberculosis in 1917 and that the disease claimed her life at age 34. Therefore, Murry's wife, Katherine Mansfield, died of extrapulmonary tuberculosis.\n\nAnswer: Katherine Mansfield died of extrapulmonary tuberculosis."
+      },
+      "polymind": {
+        "score": 1,
+        "cycles": 3,
+        "input_tokens": 29462,
+        "output_tokens": 3464,
+        "prediction": "John Middleton Murry married Katherine Mansfield in 1918, and the Mansfield passage states she was diagnosed with extrapulmonary tuberculosis in 1917 and that the disease claimed her life at age 34. The minimal term naming the cause is tuberculosis.\n\nAnswer: tuberculosis",
+        "first_plan": {
+          "cycle": 1,
+          "K": 3,
+          "L": 160,
+          "scopes": [
+            "Entity linking: confirm which John Middleton Murry is referenced and that his wife is Katherine Mansfield, not another person in the passages",
+            "Multi-hop bridge: verify the passage about Katherine Mansfield states the cause of her death and whether it is framed as the disease claiming her life",
+            "Answer phrasing: assess whether the current answer matches the exact wording in the source passage, including whether a different phrasing or fuller phrase is required"
+          ],
+          "constraints": [
+            "Only verify the identity chain from the question to the wife; do not restate the cause of death",
+            "Focus on the Mansfield passage's wording about cause of death; do not propose a final answer string",
+            "Only evaluate exact phrasing/format of the answer against source text; do not re-derive entity links"
+          ],
+          "fallback": false,
+          "mean_sim": 0.175,
+          "near_duplicate": false
+        }
+      }
+    }
+  },
+  {
+    "dataset": "math",
+    "id": "0d469d0ece1c8db4",
+    "question": "Simplify and write the result with a rational denominator: $$\\sqrt{\\sqrt[3]{\\sqrt{\\frac{1}{729}}}}$$",
+    "reference": "\\frac{\\sqrt{3}}{3}",
+    "outcomes": {
+      "vanilla": {
+        "score": 0,
+        "cycles": 0,
+        "input_tokens": 66,
+        "output_tokens": 238,
+        "prediction": "Let's go step-by-step.\n\nWe have:\n\n\\[\n\\sqrt{\\sqrt[3]{\\sqrt{\\frac{1}{729}}}}\n\\]\n\n---\n\n**Step 1: Innermost square root**\n\n\\[\n\\sqrt{\\frac{1}{729}} = \\frac{1}{\\sqrt{729}} = \\frac{1}{27}\n\\]\nsince \\( 27^2 = 729 \\).\n\n---\n\n**Step 2: Cube root**\n\n\\[\n\\sqrt[3]{\\frac{1}{27}} = \\frac{1}{3}\n\\]\nsince \\( 3^3 = 27 \\).\n\n---\n\n**Step 3: Outer square root**\n\n\\[\n\\sqrt{\\frac{1}{3}} = \\frac{1}{\\sqrt{3}}\n\\]\n\n---\n\n**Step 4: Rationalize the denominator**\n\n\\[\n\\frac{1}{\\sqrt{3}} \\cdot \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}\n\\]\n\n---\n\nAnswer: \\(\\frac{\\sqrt{3}}{3}\\)\n\n\\[\n\\boxed{\\frac{\\sqrt{3}}{3}}\n\\]\n\nAnswer: \\(\\frac{\\sqrt{3}}{3}\\)"
+      },
+      "retroformer": {
+        "score": 1,
+        "cycles": 4,
+        "input_tokens": 7714,
+        "output_tokens": 3162,
+        "prediction": "Let me recompute carefully.\n\n**Innermost:** $\\sqrt{\\frac{1}{729}} = \\frac{1}{27}$ since $27^2 = 729$.\n\n**Cube root:** $\\sqrt[3]{\\frac{1}{27}} = \\frac{1}{3}$ since $3^3 = 27$.\n\n**Outer square root:** $\\sqrt{\\frac{1}{3}} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$.\n\nCheck via exponents: $\\left(\\frac{1}{729}\\right)^{\\frac12 \\cdot \\frac13 \\cdot \\frac12} = \\left(3^{-6}\\right)^{1/12} = 3^{-1/2} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$.\n\nAnswer: $\\frac{\\sqrt{3}}{3}$\n\nAnswer: \\frac{\\sqrt{3}}{3}"
+      },
+      "polymind": {
+        "score": 1,
+        "cycles": 3,
+        "input_tokens": 18809,
+        "output_tokens": 6515,
+        "prediction": "We have  \n\\[\n\\sqrt{\\sqrt[3]{\\sqrt{\\frac{1}{729}}}}.\n\\]\n\nFirst, note \\(729 = 3^6\\), so  \n\\[\n\\sqrt{\\frac{1}{729}} = \\sqrt{\\frac{1}{3^6}} = \\frac{1}{3^3} = \\frac{1}{27}.\n\\]\n\nNext,  \n\\[\n\\sqrt[3]{\\frac{1}{27}} = \\frac{1}{3}.\n\\]\n\nFinally,  \n\\[\n\\sqrt{\\frac{1}{3}} = \\frac{1}{\\sqrt{3}}.\n\\]\n\nRationalizing the denominator:  \n\\[\n\\frac{1}{\\sqrt{3}} \\cdot \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}.\n\\]\n\nThis is mathematically the unique rationalized result. The evaluator’s ruled-out list contains exactly this value in different notations, which is a contradiction if the problem demands a rational denominator — there is no other rationalized form.\n\nAnswer: \\frac{\\sqrt{3}}{3}",
+        "first_plan": {
+          "cycle": 1,
+          "K": 3,
+          "L": 256,
+          "scopes": [
+            "Innermost radical evaluation: verify sqrt(1/729) = 1/27 and that 729 = 27^2",
+            "Nested root composition: verify the cube root of the inner result and the outer square root, including exponent laws for nested radicals",
+            "Final rationalization and denominator form: verify that the final expression has a rational denominator and matches the correct simplified value"
+          ],
+          "constraints": [
+            "Check the arithmetic of the first square root only; report whether it is correct and, if not, the correct value.",
+            "Check the composition of cube root and outer square root only; do not re-evaluate the innermost square root.",
+            "Check only the rationalization step and final answer format; do not re-derive the nested radicals."
+          ],
+          "fallback": false,
+          "mean_sim": 0.1072,
+          "near_duplicate": false
+        }
+      }
+    }
+  }
+]

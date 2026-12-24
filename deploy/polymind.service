@@ -1,0 +1,15 @@
+[Unit]
+Description=PolyMind Reflective Reasoning HTTP Server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/polymind
+EnvironmentFile=/opt/polymind/.env
+ExecStart=/opt/polymind/.venv/bin/polymind-serve --backend deepseek-flash --method polymind --host 0.0.0.0 --port 8080
+Restart=on-failure
+RestartSec=5
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

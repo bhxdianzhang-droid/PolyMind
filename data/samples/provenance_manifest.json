@@ -1,0 +1,134 @@
+{
+  "humaneval": {
+    "test": {
+      "path": "humaneval.test.jsonl",
+      "source_dataset": "openai/openai_humaneval",
+      "source_config": "openai_humaneval",
+      "source_split": "test",
+      "count": 10,
+      "source_indices": [
+        25,
+        23,
+        19,
+        11,
+        4,
+        45,
+        26,
+        9,
+        29,
+        16
+      ],
+      "sha256": "471deb4c43644a61434621fcf6a1a5247bd72d31441104243115718da7296e2b"
+    }
+  },
+  "mbpp": {
+    "test": {
+      "path": "mbpp.test.jsonl",
+      "source_dataset": "google-research-datasets/mbpp",
+      "source_config": "full",
+      "source_split": "test",
+      "count": 10,
+      "source_indices": [
+        25,
+        23,
+        19,
+        11,
+        4,
+        45,
+        26,
+        9,
+        29,
+        16
+      ],
+      "sha256": "de337caed30ce64846db6f4a6e10516f15c1230b2eee16398a86a27edea72b95"
+    }
+  },
+  "gsm8k": {
+    "test": {
+      "path": "gsm8k.test.jsonl",
+      "source_dataset": "openai/gsm8k",
+      "source_config": "main",
+      "source_split": "test",
+      "count": 10,
+      "source_indices": [
+        25,
+        23,
+        19,
+        11,
+        4,
+        45,
+        26,
+        9,
+        29,
+        16
+      ],
+      "sha256": "69763f71ecd4ca3cf75b77ba82d9170ac45626d4ee5270e80f63d428f2df36c7"
+    }
+  },
+  "math": {
+    "test": {
+      "path": "math.test.jsonl",
+      "source_dataset": "SevenAIGmbH/MATH-lighteval",
+      "source_config": "default",
+      "source_split": "test",
+      "count": 10,
+      "source_indices": [
+        25,
+        23,
+        19,
+        11,
+        4,
+        45,
+        26,
+        9,
+        29,
+        16
+      ],
+      "sha256": "8d9e2f47a39d9045edbef63cb54baba4320a2fd9f4f5079dedf13861568e5833"
+    }
+  },
+  "hotpotqa": {
+    "test": {
+      "path": "hotpotqa.test.jsonl",
+      "source_dataset": "hotpotqa/hotpot_qa",
+      "source_config": "distractor",
+      "source_split": "validation",
+      "count": 10,
+      "source_indices": [
+        25,
+        23,
+        19,
+        11,
+        4,
+        45,
+        26,
+        9,
+        29,
+        16
+      ],
+      "sha256": "0a6ea1b3473ee4932687e872a64fd7ada3b1bf455b422b1b643cdba0024486d1"
+    }
+  },
+  "2wiki": {
+    "test": {
+      "path": "2wiki.test.jsonl",
+      "source_dataset": "framolfese/2WikiMultihopQA",
+      "source_config": "default",
+      "source_split": "validation",
+      "count": 10,
+      "source_indices": [
+        25,
+        23,
+        19,
+        11,
+        4,
+        45,
+        26,
+        9,
+        29,
+        16
+      ],
+      "sha256": "c8a874913de059ff103bb518063088e5e088d79ef1020f7eab8356468496bce0"
+    }
+  }
+}

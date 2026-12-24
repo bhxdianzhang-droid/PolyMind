@@ -1,0 +1,93 @@
+{
+  "polymind_rl_s1_45": {
+    "total_updates": 45,
+    "total_batches": 60,
+    "early_mean_k": 3.75,
+    "final_mean_k": 3.956,
+    "max_mean_k": 4.0,
+    "final_k8_pct": 0.0,
+    "max_k8_pct": 0.0,
+    "early_reward": 0.3625,
+    "final_reward": 0.4875,
+    "mean_grad_norm": 0.4507,
+    "elapsed_s": 6318.8
+  },
+  "polymind_full_rl": {
+    "total_updates": 45,
+    "total_batches": 56,
+    "early_mean_k": 3.794,
+    "final_mean_k": 3.984,
+    "max_mean_k": 4.0,
+    "final_k8_pct": 0.0,
+    "max_k8_pct": 0.0,
+    "early_reward": 0.3625,
+    "final_reward": 0.2417,
+    "mean_grad_norm": 0.3864,
+    "elapsed_s": 8053.6
+  },
+  "depth_rl": {
+    "total_updates": 45,
+    "total_batches": 63,
+    "early_mean_k": 0.0,
+    "final_mean_k": 0.0,
+    "max_mean_k": 0.0,
+    "final_k8_pct": 0.0,
+    "max_k8_pct": 0.0,
+    "early_reward": 0.1625,
+    "final_reward": 0.35,
+    "mean_grad_norm": 1.0537,
+    "elapsed_s": 2429.9
+  },
+  "unbalanced_sft": {
+    "total_updates": 30,
+    "total_batches": 45,
+    "early_mean_k": 3.748,
+    "final_mean_k": 3.932,
+    "max_mean_k": 3.98,
+    "final_k8_pct": 0.0,
+    "max_k8_pct": 0.0,
+    "early_reward": 0.3125,
+    "final_reward": 0.1583,
+    "mean_grad_norm": 0.4513,
+    "elapsed_s": 4587.0
+  },
+  "polymind_rl_s46_90": {
+    "total_updates": 45,
+    "total_batches": 67,
+    "early_mean_k": 3.838,
+    "final_mean_k": 3.972,
+    "max_mean_k": 4.0,
+    "final_k8_pct": 0.0,
+    "max_k8_pct": 0.0,
+    "early_reward": 0.4437,
+    "final_reward": 0.5125,
+    "mean_grad_norm": 0.5069,
+    "elapsed_s": 6403.6
+  },
+  "role_balanced_fresh": {
+    "total_updates": 25,
+    "total_batches": 37,
+    "early_mean_k": 4.218,
+    "final_mean_k": 4.584,
+    "max_mean_k": 4.84,
+    "final_k8_pct": 0.0,
+    "max_k8_pct": 1.6,
+    "early_reward": 0.1792,
+    "final_reward": 0.2042,
+    "mean_grad_norm": 0.21,
+    "elapsed_s": 4093.4
+  },
+  "unbalanced_fresh": {
+    "total_updates": 25,
+    "total_batches": 39,
+    "early_mean_k": 4.184,
+    "final_mean_k": 5.13,
+    "max_mean_k": 5.27,
+    "final_k8_pct": 0.0,
+    "max_k8_pct": 0.0,
+    "early_reward": 0.1875,
+    "final_reward": 0.1958,
+    "mean_grad_norm": 0.1942,
+    "elapsed_s": 4047.7
+  }
+}
